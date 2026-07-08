@@ -61,7 +61,7 @@ I'm **Mubasshir**, a Web Developer currently deep-diving into the **MERN stack**
 
 <div align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=mubasshirkamali2009-art&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165"/>
-  <img src="https://streak-stats.demolab.com?user=mubasshirkamali2009-art&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
+  <img src="https://github-readme-streak-stats-eight.vercel.app?user=mubasshirkamali2009-art&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
 </div>
 
 <div align="center">
